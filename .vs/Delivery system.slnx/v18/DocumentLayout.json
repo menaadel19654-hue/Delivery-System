@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\menaa\\source\\repos\\Delivery system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08EBC482-F2BF-486E-B3D5-50ABB3F25055}|Delivery system\\Delivery system.vcxproj|C:\\Users\\menaa\\source\\repos\\Delivery system\\Delivery system\\Delivery system.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{08EBC482-F2BF-486E-B3D5-50ABB3F25055}|Delivery system\\Delivery system.vcxproj|solutionrelative:Delivery system\\Delivery system.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delivery system.cpp",
+              "DocumentMoniker": "C:\\Users\\menaa\\source\\repos\\Delivery system\\Delivery system\\Delivery system.cpp",
+              "RelativeDocumentMoniker": "Delivery system\\Delivery system.cpp",
+              "ToolTip": "C:\\Users\\menaa\\source\\repos\\Delivery system\\Delivery system\\Delivery system.cpp",
+              "RelativeToolTip": "Delivery system\\Delivery system.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-19T19:46:15.351Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
